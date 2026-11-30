@@ -1,19 +1,19 @@
 {
-  "runDate": "2026-11-23",
-  "windowStart": "2026-11-16",
-  "windowEnd": "2026-11-22",
-  "completedAt": "2026-11-23T19:14:20.547Z",
-  "acceptedCount": 6,
+  "runDate": "2026-11-30",
+  "windowStart": "2026-11-23",
+  "windowEnd": "2026-11-29",
+  "completedAt": "2026-11-30T20:12:01.302Z",
+  "acceptedCount": 4,
   "topics": [
     {
       "name": "Urban evolution and eco-evolution",
-      "count": 0,
-      "message": "No new papers identified this week"
+      "count": 1,
+      "message": "1 new paper identified this week"
     },
     {
       "name": "Thermal adaptation and tolerance",
-      "count": 1,
-      "message": "1 new paper identified this week"
+      "count": 0,
+      "message": "No new papers identified this week"
     },
     {
       "name": "Mosquito ecology and vector biology",
@@ -22,13 +22,13 @@
     },
     {
       "name": "Oviposition and habitat choice",
-      "count": 0,
-      "message": "No new papers identified this week"
+      "count": 1,
+      "message": "1 new paper identified this week"
     },
     {
       "name": "Mosquito biological control",
-      "count": 2,
-      "message": "2 new papers identified this week"
+      "count": 1,
+      "message": "1 new paper identified this week"
     },
     {
       "name": "eDNA surveillance",
@@ -37,25 +37,25 @@
     },
     {
       "name": "European arbovirus dynamics",
-      "count": 3,
-      "message": "3 new papers identified this week"
+      "count": 1,
+      "message": "1 new paper identified this week"
     }
   ],
   "sources": {
     "OpenAlex": {
       "requests": 31,
       "failures": 0,
-      "records": 282
+      "records": 262
     },
     "Crossref": {
       "requests": 31,
-      "failures": 0,
-      "records": 3002
+      "failures": 3,
+      "records": 2694
     },
     "Europe PMC": {
       "requests": 31,
       "failures": 0,
-      "records": 19
+      "records": 24
     }
   }
 }
