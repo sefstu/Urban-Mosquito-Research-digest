@@ -1,8 +1,8 @@
 {
-  "runDate": "2026-12-15",
-  "windowStart": "2026-12-08",
-  "windowEnd": "2026-12-14",
-  "completedAt": "2026-12-15T03:39:49.273Z",
+  "runDate": "2026-12-21",
+  "windowStart": "2026-12-14",
+  "windowEnd": "2026-12-20",
+  "completedAt": "2026-12-21T16:51:20.967Z",
   "acceptedCount": 3,
   "topics": [
     {
@@ -12,8 +12,8 @@
     },
     {
       "name": "Thermal adaptation and tolerance",
-      "count": 0,
-      "message": "No new papers identified this week"
+      "count": 1,
+      "message": "1 new paper identified this week"
     },
     {
       "name": "Mosquito ecology and vector biology",
@@ -37,25 +37,25 @@
     },
     {
       "name": "European arbovirus dynamics",
-      "count": 2,
-      "message": "2 new papers identified this week"
+      "count": 1,
+      "message": "1 new paper identified this week"
     }
   ],
   "sources": {
     "OpenAlex": {
       "requests": 31,
       "failures": 0,
-      "records": 335
+      "records": 396
     },
     "Crossref": {
       "requests": 31,
-      "failures": 5,
-      "records": 2515
+      "failures": 0,
+      "records": 2992
     },
     "Europe PMC": {
       "requests": 31,
-      "failures": 11,
-      "records": 33
+      "failures": 0,
+      "records": 20
     }
   }
 }
